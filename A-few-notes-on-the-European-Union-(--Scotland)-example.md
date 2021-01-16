@@ -1,5 +1,5 @@
 The European Union (+ Scotland) example is an expansion on the original "dummy app" based on a [Fifty States](https://github.com/gluonhq/gluon-samples/tree/master/fiftystates) example from Gluon. I made it to test a bit JavaFX widgets, especially:
- * ListView, or rather ChartListView (https://gluonhq.com/charmlistview-new-control-in-town/)
+ * ListView, or rather CharmListView (https://gluonhq.com/charmlistview-new-control-in-town/)
  * AppBar and buttons for filtering and sorting
  * downloading pictures from the internet
  * displaying pictures
