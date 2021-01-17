@@ -23,7 +23,6 @@ It was made by Ólafur Páll Geirsson (https://github.com/olafurpg) from ScalaMe
  *  ... Although simply learning scala.jdk converters might help a lot. I'd like to write as much in Scala as possible, but of course in many places cooperation with Java is necessary. Besides, Java 15 is much nicer than OpenJDK (Java 7, basically) I had to use when writing standard Android apps. 
 
  * In Android, cells of a scrollable list can be re-used when they leave the screen. Instead of  just sitting there in the memory, waiting to show up again, or being destroyed and recreated, Android can change their data to something else and display them as those which show up on the screen while the original ones are scrolled out of the screen. It saves resources, but goodbye FP. In short, that's why the country's data is set here in `updateItem` instead of the constructor - it can be changed. To make it more visible, I added Scotland to the list of displayed countries, but I made the background of its entry a different colour to show it's not in the EU (yet). In general, it's always good to have Scotland on your side.
-  */ 
 
 **Next steps:**
 
