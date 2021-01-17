@@ -4,6 +4,8 @@ The European Union (+ Scotland) example is an expansion on the original "dummy a
  * downloading pictures from the internet
  * displaying pictures
 
+You can download the compiled APK from [here](https://drive.google.com/file/d/1vBJy5dr1155uSDxF2j5yu0hVuviIH97Z/view?usp=sharing)
+
 Here's what I learned:
 
  * Early in the process of working on this example, I was bitten by [this bug](https://github.com/scala/bug/issues/11634): `java.lang.NoSuchMethodException: java.lang.invoke.VarHandle.releaseFence()`. You can follow the sources to learn more, but the simplest method to fix it is to add one tiny dependency to your Maven's `pom.xml:
@@ -32,4 +34,12 @@ It was made by Ólafur Páll Geirsson (https://github.com/olafurpg) from ScalaMe
 
  * Because of the same problem, I may look into [ScalaFX](http://www.scalafx.org/). Gluon Mobile uses JavaFX directly, and scala.jdk converters are pretty cool, but anyway I want to experiment with ScalaFX a bit. Maybe I will find something in it that will convince me to use it instead of JavaFX + converters.
 
- * Gluon lets me create a cache for storing pictures downloaded from Wikipedia, but for more complicated purposes I need to know how to (1) access Android's file storage directly, and also how to (2) access Android's database. 
+ * Gluon lets me create a cache for storing pictures downloaded from Wikipedia, but for more complicated purposes I need to know how to (1) access Android's file storage directly, and also how to (2) access Android's database.
+
+Even later steps:
+ * Push notifications (Google Play Services? MicroG? Something else?)
+ * Web sockets
+ * Access to the camera and microphone
+ * Android's KeyStore (e.g. for storing encrypted passwords)
+ * Intents from other apps (e.g. for file sharing)
+ * The app lifecycle, esp. how to manage going to the background and waking up, receiving an event while in the background, etc.
