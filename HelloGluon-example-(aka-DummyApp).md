@@ -2,4 +2,6 @@ This example is based on the [Hello Gluon](https://github.com/gluonhq/gluon-samp
 
 The source code is just [one file](https://github.com/makingthematrix/scalaonandroid/blob/main/src/main/scala/io/makingthematrix/scalaonandroid/dummyapp/Main.scala). Here's a [screenshot](https://drive.google.com/file/d/1QInGYJ8uympyhpl1K0d05UDObFQJC03p/view?usp=sharing) of what the app looks like when you open it. And [from here](https://drive.google.com/file/d/19UFQQhoe3hIMq1M8EvyqTFQ1cB11E9ot/view?usp=sharing) you can download the already compiled APK.
 
+Please refer to [How to compile and run an example](https://github.com/makingthematrix/scalaonandroid/wiki/How-to-compile-and-run-an-example) for details on how to, well, compile and run this example.
+
  
