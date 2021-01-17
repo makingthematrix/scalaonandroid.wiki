@@ -4,11 +4,10 @@ The European Union (+ Scotland) example is an expansion on the original "dummy a
  * downloading pictures from the internet
  * displaying pictures
 
+You can download the compiled APK from [here](https://drive.google.com/file/d/1vBJy5dr1155uSDxF2j5yu0hVuviIH97Z/view?usp=sharing)
 ![screenshot](https://drive.google.com/file/d/1djEUwK9634rdTWbukgF5SOO0HyCFSAJ8/view?usp=sharing)
 
-You can download the compiled APK from [here](https://drive.google.com/file/d/1vBJy5dr1155uSDxF2j5yu0hVuviIH97Z/view?usp=sharing)
-
-Here's what I learned:
+**What I learned**
 
  * Early in the process of working on this example, I was bitten by [this bug](https://github.com/scala/bug/issues/11634): `java.lang.NoSuchMethodException: java.lang.invoke.VarHandle.releaseFence()`. You can follow the sources to learn more, but the simplest method to fix it is to add one tiny dependency to your Maven's `pom.xml:
 ```
