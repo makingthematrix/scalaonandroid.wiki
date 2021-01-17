@@ -4,8 +4,8 @@ The European Union (+ Scotland) example is an expansion on the original "dummy a
  * downloading pictures from the internet
  * displaying pictures
 
-You can download the compiled APK from [here](https://drive.google.com/file/d/1vBJy5dr1155uSDxF2j5yu0hVuviIH97Z/view?usp=sharing)
-![screenshot](https://drive.google.com/file/d/1djEUwK9634rdTWbukgF5SOO0HyCFSAJ8/view?usp=sharing)
+You can download the compiled APK from [here](https://drive.google.com/file/d/1vBJy5dr1155uSDxF2j5yu0hVuviIH97Z/view?usp=sharing).
+And here's a [screenshot](https://drive.google.com/file/d/1djEUwK9634rdTWbukgF5SOO0HyCFSAJ8/view?usp=sharing).
 
 **What I learned**
 
