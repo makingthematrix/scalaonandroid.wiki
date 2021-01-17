@@ -4,8 +4,7 @@ The European Union (+ Scotland) example is an expansion on the original "dummy a
  * downloading pictures from the internet
  * displaying pictures
 
-You can download the compiled APK from [here](https://drive.google.com/file/d/1vBJy5dr1155uSDxF2j5yu0hVuviIH97Z/view?usp=sharing).
-And here's a [screenshot](https://drive.google.com/file/d/1djEUwK9634rdTWbukgF5SOO0HyCFSAJ8/view?usp=sharing).
+You can download the compiled APK from [here](https://drive.google.com/file/d/1vBJy5dr1155uSDxF2j5yu0hVuviIH97Z/view?usp=sharing). The source code for the example starts from [here](https://github.com/makingthematrix/scalaonandroid/tree/main/src/main/scala/io/makingthematrix/scalaonandroid/europeanunion). And here's a [screenshot](https://drive.google.com/file/d/1djEUwK9634rdTWbukgF5SOO0HyCFSAJ8/view?usp=sharing) of how it should look when you run it.
 
 **Notes**
 
@@ -39,11 +38,3 @@ It was made by Ólafur Páll Geirsson (https://github.com/olafurpg) from ScalaMe
  * Because of the same problem, I may look into [ScalaFX](http://www.scalafx.org/). Gluon Mobile uses JavaFX directly, and scala.jdk converters are pretty cool, but anyway I want to experiment with ScalaFX a bit. Maybe I will find something in it that will convince me to use it instead of JavaFX + converters.
 
  * Gluon lets me create a cache for storing pictures downloaded from Wikipedia, but for more complicated purposes I need to know how to (1) access Android's file storage directly, and also how to (2) access Android's database.
-
-Even later steps:
- * Push notifications (Google Play Services? MicroG? Something else?)
- * Web sockets
- * Access to the camera and microphone
- * Android's KeyStore (e.g. for storing encrypted passwords)
- * Intents from other apps (e.g. for file sharing)
- * The app lifecycle, esp. how to manage going to the background and waking up, receiving an event while in the background, etc.
