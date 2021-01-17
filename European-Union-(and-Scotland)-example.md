@@ -4,7 +4,7 @@ The European Union (+ Scotland) example is an expansion on the original "dummy a
  * downloading pictures from the internet
  * displaying pictures
 
-You can download the compiled APK from [here](https://drive.google.com/file/d/1vBJy5dr1155uSDxF2j5yu0hVuviIH97Z/view?usp=sharing). The source code for the example starts from [here](https://github.com/makingthematrix/scalaonandroid/tree/main/src/main/scala/io/makingthematrix/scalaonandroid/europeanunion). And here's a [screenshot](https://drive.google.com/file/d/1djEUwK9634rdTWbukgF5SOO0HyCFSAJ8/view?usp=sharing) of how it should look when you run it.
+You can download the compiled APK from [here](https://drive.google.com/file/d/1vBJy5dr1155uSDxF2j5yu0hVuviIH97Z/view?usp=sharing). The source code for the example starts from [here](https://github.com/makingthematrix/scalaonandroid/tree/main/src/main/scala/io/makingthematrix/scalaonandroid/europeanunion). And here's a [screenshot](https://drive.google.com/file/d/1djEUwK9634rdTWbukgF5SOO0HyCFSAJ8/view?usp=sharing) of how it should look when you run it. If you want to learn how to do it yourself, please first read [What do you need](https://github.com/makingthematrix/scalaonandroid/wiki/What-do-you-need) and [How to compile and run an example](https://github.com/makingthematrix/scalaonandroid/wiki/How-to-compile-and-run-an-example).
 
 **Notes**
 
