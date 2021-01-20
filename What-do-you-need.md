@@ -2,7 +2,7 @@
 
 2. You need Linux. It looks like at least for now only the Linux version of GraalVM can build Android apps. And that's what we will be using.
 
-3. Download GraalVM for Linux, for Java 11 from here: [https://github.com/graalvm/graalvm-ce-builds/releases](https://github.com/graalvm/graalvm-ce-builds/releases)
+3. Download GraalVM for Linux, for Java 11 from here: [https://github.com/graalvm/graalvm-ce-builds/releases](https://github.com/graalvm/graalvm-ce-builds/releases). Use version 20.x. For the moment, at least at my computer, GraalVM 21.0.0 doesn't work with Gluon's client-maven-plugin 0.1.35.
 
 4. Add this to your `~/.bash_profile`:
 
