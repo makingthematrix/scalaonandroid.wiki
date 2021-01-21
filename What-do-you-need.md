@@ -16,9 +16,10 @@
 
    ```
    > java -version
-   openjdk version "11.0.9" 2020-10-20
-   OpenJDK Runtime Environment GraalVM CE 20.3.0 (build 11.0.9+10-jvmci-20.3-b06)
-   OpenJDK 64-Bit Server VM GraalVM CE 20.3.0 (build 11.0.9+10-jvmci-20.3-b06, mixed mode, sharing)
+   openjdk version "11.0.10" 2021-01-19
+   OpenJDK Runtime Environment GraalVM CE 21.0.0 (build 11.0.10+8-jvmci-21.0-b06)
+   OpenJDK 64-Bit Server VM GraalVM CE 21.0.0 (build 11.0.10+8-jvmci-21.0-b06, mixed mode, sharing)
+
    ```
 
 (The GraalVM version may differ).
