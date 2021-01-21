@@ -35,11 +35,9 @@ You can choose which one you want to run by opening `pom.xml` and changing the c
 
    * In the profiles section, I keep both the desktop and Android profile. This allows for running the app on the computer without the need to have my Android phone around all the time.
 
-4. First try to build the app with `mvn client:build` and solve the problems along the way. If it works, `mvn client:run` will run the desktop version of the dummy app. If you run "Dummy App" you will see a window with the title "Hello, Gluon Mobile!",  a picture of this weird Java mascot, the Duke, and a button with a magnifying glass icon. Clicking on it does not really let you search for anything, however, but will print "log something with Scala" to the console.
+4. First try to build the app with `mvn client:build` and solve the problems along the way. If it works, `mvn client:run` will run the desktop version of the dummy app. If you run "Dummy App" you will see a window with the title "Hello, Gluon Mobile!",  a picture of this weird Java mascot, the Duke, and a button with a magnifying glass icon. Clicking on it does not really let you search for anything, however, but will print "log something with Scala" to the console. In future, if you change something in the code that does not touch Android, and just want to check quickly the results on the desktop, you can do that with `mvn javafx:run`. It will compile and run the app but won't build the native image.
 
-In future, if you change something in the code that does not touch Android, and just want to check quickly the results on the desktop, you can do that with `mvn javafx:run`. It will compile and run the app but won't build the native image.
-
-4. When that works, you can try to compile an Android APK:
+5. When that works, you can try to compile an Android APK:
 
    ```
    mvn -Pandroid client:build client:package
