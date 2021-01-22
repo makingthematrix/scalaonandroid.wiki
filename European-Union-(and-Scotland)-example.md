@@ -30,7 +30,7 @@ It was made by Ólafur Páll Geirsson (https://github.com/olafurpg) from ScalaMe
 
  * I see that I can also use CSS. I'm not a big fan but I'd like to at least read more.
 
- * **The APK crashes on Google Pixel 5 with Android 11 and I want to know why.**
+ * The APK crashes on Google Pixel 5 with Android 11. This is because if [this](https://github.com/gluonhq/substrate/issues/840). And just as in the case of the `releaseFence` bug mentioned above, people working on Gluon Substrate are already working on a fix. 
 
  * Because of quirkiness of JavaFX listeners (mentioned above) I'd like to look into [Glide](https://github.com/bumptech/glide) as an alternative for downloading and displaying pictures. Another step on this trail would be to look into [OkHttp](https://square.github.io/okhttp/) as a http requests library for Android. Glide and OkHttp work well together and they are both very popular in Android app development. Unfortunately, they are both in Java and OkHttp v4 is in Kotlin (v3 is on long time support). I'd prefer to have Scala solutions for both. 
 
