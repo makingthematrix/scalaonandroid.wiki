@@ -2,3 +2,4 @@
 * https://medium.com/graalvm/working-with-native-image-efficiently-c512ccdcd61b
 * https://github.com/scalameta/sbt-native-image/releases/tag/v0.3.0
 * https://github.com/vmencik/akka-graal-config
+* https://www.youtube.com/watch?v=APi3Nm6ScoY - a ScalaFX lecture
