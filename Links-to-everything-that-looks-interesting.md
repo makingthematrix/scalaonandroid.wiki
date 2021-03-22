@@ -3,3 +3,4 @@
 * https://github.com/scalameta/sbt-native-image/releases/tag/v0.3.0
 * https://github.com/vmencik/akka-graal-config
 * https://www.youtube.com/watch?v=APi3Nm6ScoY - a ScalaFX lecture
+* https://www.graalvm.org/reference-manual/native-image/NativeImageMavenPlugin/
