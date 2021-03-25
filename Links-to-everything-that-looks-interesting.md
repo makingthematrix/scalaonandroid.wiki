@@ -4,3 +4,4 @@
 * https://github.com/vmencik/akka-graal-config
 * https://www.youtube.com/watch?v=APi3Nm6ScoY - a ScalaFX lecture
 * https://www.graalvm.org/reference-manual/native-image/NativeImageMavenPlugin/
+* https://github.com/android/architecture-samples
