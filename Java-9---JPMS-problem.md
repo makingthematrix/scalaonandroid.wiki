@@ -53,12 +53,12 @@ In short, and this is my current, very simple and probably a bit wrong reasoning
 and since Java 9 it is misunderstood - the name shouldn't contain the underscore, and possibly there's also a problem with numbers and the dot character.
 
 ###Links:
-https://dzone.com/articles/automatic-module-name-calling-all-java-library-maintainers
-https://users.scala-lang.org/t/scala-jdk-11-and-jpms/6102
-https://stackoverflow.com/questions/48714633/automatic-module-name-containing-number/48714979#48714979
-https://stackoverflow.com/questions/46683561/how-to-resolve-a-maven-dependency-with-a-name-that-is-not-compliant-with-the-jav/46685325#46685325
-https://stackoverflow.com/questions/59844195/how-to-add-spark-dependencies-in-spring-boot-multi-module-java-11-project/59844858#59844858
-https://stackoverflow.com/questions/46501388/unable-to-derive-module-descriptor-for-auto-generated-module-names-in-java-9
+* https://dzone.com/articles/automatic-module-name-calling-all-java-library-maintainers
+* https://users.scala-lang.org/t/scala-jdk-11-and-jpms/6102
+* https://stackoverflow.com/questions/48714633/automatic-module-name-containing-number/48714979#48714979
+* https://stackoverflow.com/questions/46683561/how-to-resolve-a-maven-dependency-with-a-name-that-is-not-compliant-with-the-jav/46685325#46685325
+* https://stackoverflow.com/questions/59844195/how-to-add-spark-dependencies-in-spring-boot-multi-module-java-11-project/59844858#59844858
+* https://stackoverflow.com/questions/46501388/unable-to-derive-module-descriptor-for-auto-generated-module-names-in-java-9
 
 ###Possible solutions:
 1. Migrate from maven to sbt. There are two maven plugins which will make it hard: `javafx-maven-plugin` and Gluon's `client-maven-plugin`. For JavaFX, we have an SBT alternative (https://github.com/QuadStingray/sbt-javafx/) and also ScalaFX has a solution that doesn't involve a plugin, as far as I know. The Gluon's plugin (https://github.com/gluonhq/client-maven-plugin) is a tougher cookie. More research needed.
