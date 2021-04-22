@@ -5,3 +5,4 @@
 * https://www.youtube.com/watch?v=APi3Nm6ScoY - a ScalaFX lecture
 * https://www.graalvm.org/reference-manual/native-image/NativeImageMavenPlugin/
 * https://github.com/android/architecture-samples
+* https://fbflipper.com/ - a diagnostic tool for Android apps, independent from Android Studio
