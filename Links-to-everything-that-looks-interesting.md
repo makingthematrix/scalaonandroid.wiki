@@ -6,3 +6,5 @@
 * https://www.graalvm.org/reference-manual/native-image/NativeImageMavenPlugin/
 * https://github.com/android/architecture-samples
 * https://fbflipper.com/ - a diagnostic tool for Android apps, independent from Android Studio
+
+An error that pops up when trying to run an FXGL minimal app on Android (but not desktop): https://github.com/oracle/graal/issues/3406
